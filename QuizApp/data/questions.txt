@@ -1,0 +1,7 @@
+0||||||A|General|1
+1|What is the capital of France?|London|Berlin|Madrid|Paris|D|Geography|1
+2|What is 5 * 6?|25|30|35|40|B|Math|1
+3|Which language is used for Win32 API?|Python|Java|C++|C#|C|Programming|2
+4|What does CPU stand for?|Central Processing Unit|Computer Processing Unit|Core Processing Unit|Central Process Unit|A|Computer|1
+5|Which data structure uses LIFO?|Queue|Stack|Tree|Graph|B|DataStructures|1
+11|who was the 16th president of the United States|Trump|Joe Biden|Abraham Lincoln|George Washinton|C|General|1
